@@ -1,10 +1,20 @@
 # QKnotes
 
+[![QKnotes Android Build Test](https://github.com/mskian/qknotes/actions/workflows/android-build-test.yml/badge.svg)](https://github.com/mskian/qknotes/actions/workflows/android-build-test.yml)  
+
 Write, organize & sync quotes and Tamil kavithai live on Nextcloud via WebDAV.
 
 **QKnotes** (`com.santhoshveer.qknotes`) is a lightweight, privacy-focused native Android application built with Kotlin, Jetpack Compose, and Material 3 Expressive design for writing, browsing, editing, and syncing quotes and Tamil kavithai directly with your own Nextcloud server over HTTPS WebDAV — with zero local quote caching.
 
 **Repository:** [https://github.com/mskian/qknotes](https://github.com/mskian/qknotes)
+
+---
+
+## Screenshots
+
+| Home (Sync List) | Home (Synced List) | Add | Edit |
+| :--: | :--: | :--: | :--: |
+| <img src="screenshots/1.jpg" width="200" alt="Home (Sync List)"> | <img src="screenshots/2.jpg" width="200" alt="Home (Synced List)"> | <img src="screenshots/3.jpg" width="200" alt="Add"> | <img src="screenshots/4.jpg" width="200" alt="Edit"> |
 
 ---
 
